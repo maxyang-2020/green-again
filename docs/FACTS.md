@@ -21,6 +21,6 @@ The texts are in `src/i18n.ts` (`FACTS` for the finds, `NOTES` for the animals),
 | monkey | Seeds carried in the cheeks, over 400 m at most; do not feed, touch or disturb | https://tdr.lib.ntu.edu.tw/handle/123456789/35366, https://www.taiwannews.com.tw/zh/news/5996055 |
 | bear | Only native bear, over 80% plant food, about 17,000 to 20,000 seeds in one dropping | https://www.storm.mg/article/11192292 |
 | bees | More than 75% of food crops depend to some extent on pollination (by crop type, not by weight) | https://www.fao.org/pollination/about/en/ |
-| serow | Only wild bovid in Taiwan, horns on both sexes, never shed, hooves for rock | https://conservation.forest.gov.tw/File.aspx?fno=65405, https://zoo.kcg.gov.tw/zh-tw/animal/9 |
+| serow | Only wild bovid in Taiwan (goats and cattle are both in the family Bovidae, which is general knowledge), horns never shed, walks on steep rock | https://conservation.forest.gov.tw/File.aspx?fno=65405, https://zoo.kcg.gov.tw/zh-tw/animal/9 |
 
 Left out on purpose: how many leopard cats or black bears are left. Sources disagree (bears: 200 to 600 in older estimates, about 1,200 in the forestry agency's estimate of March 2026).

@@ -43,7 +43,7 @@ Dig open a wildlife way, and animals cut off by the garbage can cross with their
 | Leopard cat | Formosan black bear | Formosan serow |
 | --- | --- | --- |
 | ![Leopard cats on a wildlife way](docs/images/cat-en.jpg) | ![Black bears on a wildlife way](docs/images/bear-en.jpg) | ![Serows on a wildlife way](docs/images/serow-en.jpg) |
-| An endangered wild cat of the low hills. Roads cut its home apart, and crossing them is dangerous. | Over 80% of its food is plants. It spreads seeds through the forest as it walks. | The only wild member of the cattle family in Taiwan. It can walk on steep rock. |
+| An endangered wild cat of the low hills. Roads cut its home apart, and crossing them is dangerous. | Over 80% of its food is plants. It spreads seeds through the forest as it walks. | Goats and cows are relatives: both belong to the cattle family. This is its only wild member in Taiwan. |
 
 The other three are the Eurasian otter, the Formosan macaque and bees.
 
