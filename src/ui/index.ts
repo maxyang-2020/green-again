@@ -128,7 +128,7 @@ export function createUI(root: HTMLElement, level: LevelData, game: Game, stage:
   const hinted = new Set<number>();
   let fullIn = 0, shopOpen = false, confirmNew = false, shownMoney = game.view.money, phase = '', bannerTimer = 0, firstDig = false, firstDrive = false, tipKey = '';
   const text = (n: HTMLElement, v: string) => { if (n.textContent !== v) n.textContent = v; };
-  /** Chinese may break anywhere, which splits words. Keep each word, with its punctuation, in one piece. */
+  /** Chinese may break anywhere, which splits words. Keep each word, with its punctuation, in one piece. A \u2060 in a text glues two words that the segmenter does not know as one. */
   const words = 'Segmenter' in Intl ? new Intl.Segmenter('zh-Hant', { granularity: 'word' }) : null;
   function prose(n: HTMLElement, v: string) {
     if (getLang() !== 'zh' || !words) { n.textContent = v; return; }
@@ -136,7 +136,7 @@ export function createUI(root: HTMLElement, level: LevelData, game: Game, stage:
     for (const { segment } of words.segment(v)) {
       if (!segment.trim()) { parts.push(' '); continue; }
       const last = parts.at(-1);
-      if (last !== undefined && (/^[，。、：？！」）]/.test(segment) || /[「（]$/.test(last))) parts[parts.length - 1] += segment; else parts.push(segment);
+      if (last !== undefined && (/^[，。、：？！」）]/.test(segment) || /[「（\u2060]$/.test(last))) parts[parts.length - 1] += segment; else parts.push(segment);
     }
     n.replaceChildren(...parts.map((w) => { if (w === ' ') return document.createTextNode(w); const s = document.createElement('span'); s.textContent = w; s.className = 'word'; return s; }));
   }

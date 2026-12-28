@@ -165,7 +165,7 @@ const NOTES: Record<Lang, Record<Wild, { name: string; note: string }>> = {
     monkey: { name: '台灣獼猴', note: '只有台灣才有的猴子。牠把果子塞進頰囊帶走，最遠能把種子帶到四百公尺外。遇到牠要記得：不餵食、不接觸、不干擾。' },
     bear: { name: '台灣黑熊', note: '台灣唯一的原生熊，胸前有 V 字。食物八成以上是植物。有人在一坨熊大便裡找到一萬七千多顆種子，牠一邊走，一邊幫森林播種。' },
     bees: { name: '蜜蜂', note: '全世界四分之三以上的糧食作物，多少要靠蜜蜂這類動物傳花粉。在陽台種幾盆會開花的植物，就能幫上牠們。' },
-    serow: { name: '台灣野山羊', note: '也叫長鬃山羊。山羊和牛是親戚，都屬於牛\u2060科，角一輩子不會脫落。牠是台灣唯一的野生牛\u2060科動物，陡峭的岩壁也走得過去。' },
+    serow: { name: '台灣野山羊', note: '也叫長\u2060鬃山羊。山羊和牛是親戚，都屬於牛\u2060科，角一輩子不會脫落。牠是台灣唯一的野生牛\u2060科動物，陡峭的岩壁也走得過去。' },
   },
   en: {
     otter: { name: 'Eurasian Otter', note: 'In Taiwan, only the island of Kinmen still has a stable group. When waterways are cut off, otters must cross roads, and many are hit by cars.' },
