@@ -30,13 +30,11 @@ Everything you find goes to the Mountain Museum. Each piece has a short story an
 
 ![A pendulum clock in the museum, with its fact](docs/images/museum-en.jpg)
 
-| Topic | What the game tells you |
-| --- | --- |
-| Old appliances | In Taiwan, a shop that sells you a new TV must take the old one for free. Never take an old fridge apart: its cooling gas pollutes. |
-| Battery safety | A lithium battery crushed in a garbage truck can start a fire. Recycle batteries separately. |
-| Saving energy | Making things from recycled aluminum takes about 90% less energy than starting from ore. |
-| Electronic waste | The world threw away 62 million tonnes of electronics in 2022. Only 22.3% is documented as properly recycled. |
-| Plastic | "A plastic bottle takes 450 years to break down" is an estimate. Nobody has measured it. |
+- **Old appliances**: In Taiwan, a shop that sells you a new TV must take the old one for free. Never take an old fridge apart: its cooling gas pollutes.
+- **Battery safety**: A lithium battery crushed in a garbage truck can start a fire. Recycle batteries separately.
+- **Saving energy**: Making things from recycled aluminum takes about 90% less energy than starting from ore.
+- **Electronic waste**: The world threw away 62 million tonnes of electronics in 2022. Only 22.3% is documented as properly recycled.
+- **Plastic**: "A plastic bottle takes 450 years to break down" is an estimate. Nobody has measured it.
 
 ### Six animals to meet
 
